@@ -5,8 +5,6 @@ Build a production-ready Subscription Management System API that handles real us
 
 Authenticate users using JWTs, connect a database, create models and schemas, and integrate it with ORMs. Structure the architecture of your API to ensure scalability and seamless communication with the frontend.
 
-If you're getting started and need assistance or face any bugs, join our active Discord community with over 50k+ members. It's a place where people help each other out.
-
 ⚙️ Tech Stack
 Node.js
 Express.js
@@ -37,6 +35,7 @@ Make sure you have the following installed on your machine:
 Git
 Node.js
 npm (Node Package Manager)
+
 Cloning the Repository
 
 git clone https://github.com/adrianhajdin/subscription-tracker-api.git
